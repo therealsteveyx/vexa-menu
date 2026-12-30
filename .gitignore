@@ -1,0 +1,8 @@
+/build/
+.vs/
+.vscode/
+.idea/
+*.user
+*.aps
+*.log
+Thumbs.db

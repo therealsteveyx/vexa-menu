@@ -1,0 +1,444 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="App">
+      <UniqueIdentifier>{05BD05DB-FA89-4B2D-98BD-4E1DF8FDBA81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{23D9FC98-7877-4D7E-B3CE-2454EAC5CAA8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Fonts">
+      <UniqueIdentifier>{33B70C88-C639-4D65-850F-CEB78FFBE481}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{97DFD8A3-1127-4882-8A52-FE13197E970F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics">
+      <UniqueIdentifier>{EDC2C39A-9368-4238-9381-2C1247950D4A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu">
+      <UniqueIdentifier>{3107D2E8-AC0F-40A4-9CE6-875EB948AD8B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Data">
+      <UniqueIdentifier>{A4968481-29D6-459E-8304-79996D53F7E3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Layout">
+      <UniqueIdentifier>{E63C4E7F-B28E-4177-9A1C-7505D800D3C3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Pages">
+      <UniqueIdentifier>{1B26A7AC-13BB-4713-A3FF-5D3ADD1C77D8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Pages\Aimbot">
+      <UniqueIdentifier>{56BBB996-F499-4B69-9722-65F4C6F1A3A7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Pages\Config">
+      <UniqueIdentifier>{D7B87E65-2BD7-4725-9DDF-041E725FAFEB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Pages\Misc">
+      <UniqueIdentifier>{CB77AD4C-7439-49A0-96E1-D62F66DB450D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Pages\Visuals">
+      <UniqueIdentifier>{44ED2F85-B06F-48AC-83FE-9A353032B0C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Previews">
+      <UniqueIdentifier>{45951C29-CFE7-4B45-9319-79801387F90C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu\Widgets">
+      <UniqueIdentifier>{A727DC12-19BE-4F71-8075-6F29F533E0C9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Platform">
+      <UniqueIdentifier>{57768691-D7D1-4BC0-B037-049F393E1344}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty">
+      <UniqueIdentifier>{B0D7945B-8847-4BD4-8D5E-C80A0F4CE5CA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{E3E850CB-ACD6-4411-8525-9E1C1A18A107}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\Controls">
+      <UniqueIdentifier>{2124A802-DFDE-40D8-92B7-9B0CD0329069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\Typography">
+      <UniqueIdentifier>{D5717D62-EF47-4BC5-9EB2-6E82883FA449}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\application.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\frame_pacer.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\hit_region.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\hotkeys.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\main.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\menu_placement.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\assets\flag_data.cpp">
+      <Filter>Assets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\assets\flags.cpp">
+      <Filter>Assets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\assets\fonts\fallback_data.cpp">
+      <Filter>Assets\Fonts</Filter>
+    </ClCompile>
+    <ClCompile Include="src\assets\fonts\montserrat_data.cpp">
+      <Filter>Assets\Fonts</Filter>
+    </ClCompile>
+    <ClCompile Include="src\assets\logo.cpp">
+      <Filter>Assets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\assets\logo_data.cpp">
+      <Filter>Assets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\language.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\d3d11_renderer.cpp">
+      <Filter>Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\texture.cpp">
+      <Filter>Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\data\strings.cpp">
+      <Filter>Menu\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\layout\breadcrumb.cpp">
+      <Filter>Menu\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\layout\columns.cpp">
+      <Filter>Menu\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\layout\section.cpp">
+      <Filter>Menu\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\layout\sidebar.cpp">
+      <Filter>Menu\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\layout\tab_bar.cpp">
+      <Filter>Menu\Layout</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\menu.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\aimbot\general.cpp">
+      <Filter>Menu\Pages\Aimbot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\aimbot\targeting.cpp">
+      <Filter>Menu\Pages\Aimbot</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\config\configs.cpp">
+      <Filter>Menu\Pages\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\config\settings.cpp">
+      <Filter>Menu\Pages\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\misc\movement.cpp">
+      <Filter>Menu\Pages\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\misc\other.cpp">
+      <Filter>Menu\Pages\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\visuals\players.cpp">
+      <Filter>Menu\Pages\Visuals</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\visuals\radar.cpp">
+      <Filter>Menu\Pages\Visuals</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\pages\visuals\world.cpp">
+      <Filter>Menu\Pages\Visuals</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\previews\bone_picker.cpp">
+      <Filter>Menu\Previews</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\previews\esp_preview.cpp">
+      <Filter>Menu\Previews</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\previews\figure.cpp">
+      <Filter>Menu\Previews</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\previews\radar_preview.cpp">
+      <Filter>Menu\Previews</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\bevel.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\button.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\color_picker.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\dropdown.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\keybind.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\language_select.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\popover.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\segmented.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\slider.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\widgets\toggle.cpp">
+      <Filter>Menu\Widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\platform\win32_window.cpp">
+      <Filter>Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\controls\caret.cpp">
+      <Filter>UI\Controls</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\controls\scroll.cpp">
+      <Filter>UI\Controls</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\icons.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\motion.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\primitives.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\runtime.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\svg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\typography\font_cache.cpp">
+      <Filter>UI\Typography</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\typography\kerning.cpp">
+      <Filter>UI\Typography</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\typography\sfnt_reader.cpp">
+      <Filter>UI\Typography</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_draw.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_tables.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_widgets.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_dx11.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\misc\freetype\imgui_freetype.cpp">
+      <Filter>ThirdParty</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app\application.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\frame_pacer.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\hit_region.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\hotkeys.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\menu_placement.h">
+      <Filter>App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\assets\flag_data.h">
+      <Filter>Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\assets\flags.h">
+      <Filter>Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\assets\fonts\fallback_data.h">
+      <Filter>Assets\Fonts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\assets\fonts\montserrat_data.h">
+      <Filter>Assets\Fonts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\assets\logo.h">
+      <Filter>Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\assets\logo_data.h">
+      <Filter>Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\language.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\product_info.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\d3d11_renderer.h">
+      <Filter>Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\texture.h">
+      <Filter>Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\data\features.h">
+      <Filter>Menu\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\data\strings.h">
+      <Filter>Menu\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\layout\breadcrumb.h">
+      <Filter>Menu\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\layout\columns.h">
+      <Filter>Menu\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\layout\section.h">
+      <Filter>Menu\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\layout\sidebar.h">
+      <Filter>Menu\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\layout\tab_bar.h">
+      <Filter>Menu\Layout</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\menu.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\aimbot\general.h">
+      <Filter>Menu\Pages\Aimbot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\aimbot\targeting.h">
+      <Filter>Menu\Pages\Aimbot</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\config\configs.h">
+      <Filter>Menu\Pages\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\config\settings.h">
+      <Filter>Menu\Pages\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\misc\movement.h">
+      <Filter>Menu\Pages\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\misc\other.h">
+      <Filter>Menu\Pages\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\visuals\players.h">
+      <Filter>Menu\Pages\Visuals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\visuals\radar.h">
+      <Filter>Menu\Pages\Visuals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\pages\visuals\world.h">
+      <Filter>Menu\Pages\Visuals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\previews\bone_picker.h">
+      <Filter>Menu\Previews</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\previews\esp_preview.h">
+      <Filter>Menu\Previews</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\previews\figure.h">
+      <Filter>Menu\Previews</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\previews\radar_preview.h">
+      <Filter>Menu\Previews</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\style.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\bevel.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\button.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\color_picker.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\dropdown.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\item.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\keybind.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\language_select.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\popover.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\segmented.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\slider.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\widgets\toggle.h">
+      <Filter>Menu\Widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\platform\win32_window.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\controls\caret.h">
+      <Filter>UI\Controls</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\controls\scroll.h">
+      <Filter>UI\Controls</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\icons.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\imgui_session.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\motion.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\primitives.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\runtime.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\svg.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\theme.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\typography\font_cache.h">
+      <Filter>UI\Typography</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\typography\kerning.h">
+      <Filter>UI\Typography</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\typography\sfnt_reader.h">
+      <Filter>UI\Typography</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

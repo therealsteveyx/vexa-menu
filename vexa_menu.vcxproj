@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{F4C84EA7-9389-4574-A1F9-3AC7465CD67B}</ProjectGuid>
+    <RootNamespace>vexa_menu</RootNamespace>
+    <TargetName>vexa_menu</TargetName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <VcpkgEnabled>false</VcpkgEnabled>
+  </PropertyGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\application.cpp" />
+    <ClCompile Include="src\app\frame_pacer.cpp" />
+    <ClCompile Include="src\app\hit_region.cpp" />
+    <ClCompile Include="src\app\hotkeys.cpp" />
+    <ClCompile Include="src\app\main.cpp" />
+    <ClCompile Include="src\app\menu_placement.cpp" />
+    <ClCompile Include="src\assets\flag_data.cpp" />
+    <ClCompile Include="src\assets\flags.cpp">
+      <DisableSpecificWarnings>4702;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <ClCompile Include="src\assets\fonts\fallback_data.cpp" />
+    <ClCompile Include="src\assets\fonts\montserrat_data.cpp">
+      <AdditionalOptions>/utf-8 /Zm2000 /bigobj %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="src\assets\logo.cpp" />
+    <ClCompile Include="src\assets\logo_data.cpp" />
+    <ClCompile Include="src\core\language.cpp" />
+    <ClCompile Include="src\graphics\d3d11_renderer.cpp" />
+    <ClCompile Include="src\graphics\texture.cpp" />
+    <ClCompile Include="src\menu\data\strings.cpp" />
+    <ClCompile Include="src\menu\layout\breadcrumb.cpp" />
+    <ClCompile Include="src\menu\layout\columns.cpp" />
+    <ClCompile Include="src\menu\layout\section.cpp" />
+    <ClCompile Include="src\menu\layout\sidebar.cpp" />
+    <ClCompile Include="src\menu\layout\tab_bar.cpp" />
+    <ClCompile Include="src\menu\menu.cpp" />
+    <ClCompile Include="src\menu\pages\aimbot\general.cpp" />
+    <ClCompile Include="src\menu\pages\aimbot\targeting.cpp" />
+    <ClCompile Include="src\menu\pages\config\configs.cpp" />
+    <ClCompile Include="src\menu\pages\config\settings.cpp" />
+    <ClCompile Include="src\menu\pages\misc\movement.cpp" />
+    <ClCompile Include="src\menu\pages\misc\other.cpp" />
+    <ClCompile Include="src\menu\pages\visuals\players.cpp" />
+    <ClCompile Include="src\menu\pages\visuals\radar.cpp" />
+    <ClCompile Include="src\menu\pages\visuals\world.cpp" />
+    <ClCompile Include="src\menu\previews\bone_picker.cpp" />
+    <ClCompile Include="src\menu\previews\esp_preview.cpp" />
+    <ClCompile Include="src\menu\previews\figure.cpp" />
+    <ClCompile Include="src\menu\previews\radar_preview.cpp" />
+    <ClCompile Include="src\menu\widgets\bevel.cpp" />
+    <ClCompile Include="src\menu\widgets\button.cpp" />
+    <ClCompile Include="src\menu\widgets\color_picker.cpp" />
+    <ClCompile Include="src\menu\widgets\dropdown.cpp" />
+    <ClCompile Include="src\menu\widgets\keybind.cpp" />
+    <ClCompile Include="src\menu\widgets\language_select.cpp" />
+    <ClCompile Include="src\menu\widgets\popover.cpp" />
+    <ClCompile Include="src\menu\widgets\segmented.cpp" />
+    <ClCompile Include="src\menu\widgets\slider.cpp" />
+    <ClCompile Include="src\menu\widgets\toggle.cpp" />
+    <ClCompile Include="src\platform\win32_window.cpp" />
+    <ClCompile Include="src\ui\controls\caret.cpp" />
+    <ClCompile Include="src\ui\controls\scroll.cpp" />
+    <ClCompile Include="src\ui\icons.cpp" />
+    <ClCompile Include="src\ui\motion.cpp" />
+    <ClCompile Include="src\ui\primitives.cpp" />
+    <ClCompile Include="src\ui\runtime.cpp" />
+    <ClCompile Include="src\ui\svg.cpp" />
+    <ClCompile Include="src\ui\theme.cpp" />
+    <ClCompile Include="src\ui\typography\font_cache.cpp" />
+    <ClCompile Include="src\ui\typography\kerning.cpp" />
+    <ClCompile Include="src\ui\typography\sfnt_reader.cpp" />
+    <ClCompile Include="thirdparty\imgui\imgui.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_draw.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_tables.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_widgets.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_dx11.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_win32.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\misc\freetype\imgui_freetype.cpp">
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app\application.h" />
+    <ClInclude Include="src\app\frame_pacer.h" />
+    <ClInclude Include="src\app\hit_region.h" />
+    <ClInclude Include="src\app\hotkeys.h" />
+    <ClInclude Include="src\app\menu_placement.h" />
+    <ClInclude Include="src\assets\flag_data.h" />
+    <ClInclude Include="src\assets\flags.h" />
+    <ClInclude Include="src\assets\fonts\fallback_data.h" />
+    <ClInclude Include="src\assets\fonts\montserrat_data.h" />
+    <ClInclude Include="src\assets\logo.h" />
+    <ClInclude Include="src\assets\logo_data.h" />
+    <ClInclude Include="src\core\language.h" />
+    <ClInclude Include="src\core\product_info.h" />
+    <ClInclude Include="src\graphics\d3d11_renderer.h" />
+    <ClInclude Include="src\graphics\texture.h" />
+    <ClInclude Include="src\menu\data\features.h" />
+    <ClInclude Include="src\menu\data\strings.h" />
+    <ClInclude Include="src\menu\layout\breadcrumb.h" />
+    <ClInclude Include="src\menu\layout\columns.h" />
+    <ClInclude Include="src\menu\layout\section.h" />
+    <ClInclude Include="src\menu\layout\sidebar.h" />
+    <ClInclude Include="src\menu\layout\tab_bar.h" />
+    <ClInclude Include="src\menu\menu.h" />
+    <ClInclude Include="src\menu\pages\aimbot\general.h" />
+    <ClInclude Include="src\menu\pages\aimbot\targeting.h" />
+    <ClInclude Include="src\menu\pages\config\configs.h" />
+    <ClInclude Include="src\menu\pages\config\settings.h" />
+    <ClInclude Include="src\menu\pages\misc\movement.h" />
+    <ClInclude Include="src\menu\pages\misc\other.h" />
+    <ClInclude Include="src\menu\pages\visuals\players.h" />
+    <ClInclude Include="src\menu\pages\visuals\radar.h" />
+    <ClInclude Include="src\menu\pages\visuals\world.h" />
+    <ClInclude Include="src\menu\previews\bone_picker.h" />
+    <ClInclude Include="src\menu\previews\esp_preview.h" />
+    <ClInclude Include="src\menu\previews\figure.h" />
+    <ClInclude Include="src\menu\previews\radar_preview.h" />
+    <ClInclude Include="src\menu\style.h" />
+    <ClInclude Include="src\menu\widgets\bevel.h" />
+    <ClInclude Include="src\menu\widgets\button.h" />
+    <ClInclude Include="src\menu\widgets\color_picker.h" />
+    <ClInclude Include="src\menu\widgets\dropdown.h" />
+    <ClInclude Include="src\menu\widgets\item.h" />
+    <ClInclude Include="src\menu\widgets\keybind.h" />
+    <ClInclude Include="src\menu\widgets\language_select.h" />
+    <ClInclude Include="src\menu\widgets\popover.h" />
+    <ClInclude Include="src\menu\widgets\segmented.h" />
+    <ClInclude Include="src\menu\widgets\slider.h" />
+    <ClInclude Include="src\menu\widgets\toggle.h" />
+    <ClInclude Include="src\platform\win32_window.h" />
+    <ClInclude Include="src\ui\controls\caret.h" />
+    <ClInclude Include="src\ui\controls\scroll.h" />
+    <ClInclude Include="src\ui\icons.h" />
+    <ClInclude Include="src\ui\imgui_session.h" />
+    <ClInclude Include="src\ui\motion.h" />
+    <ClInclude Include="src\ui\primitives.h" />
+    <ClInclude Include="src\ui\runtime.h" />
+    <ClInclude Include="src\ui\svg.h" />
+    <ClInclude Include="src\ui\theme.h" />
+    <ClInclude Include="src\ui\typography\font_cache.h" />
+    <ClInclude Include="src\ui\typography\kerning.h" />
+    <ClInclude Include="src\ui\typography\sfnt_reader.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)build\$(Configuration.ToLower())\</OutDir>
+    <IntDir>$(ProjectDir)build\$(Configuration.ToLower())\obj\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(ProjectDir)build\$(Configuration.ToLower())\</OutDir>
+    <IntDir>$(ProjectDir)build\$(Configuration.ToLower())\obj\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)thirdparty;$(ProjectDir)thirdparty\imgui;$(ProjectDir)thirdparty\imgui\backends;$(ProjectDir)thirdparty\imgui\misc\freetype;$(ProjectDir)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>NOMINMAX;IMGUI_DEFINE_MATH_OPERATORS;IMGUI_DISABLE_OBSOLETE_FUNCTIONS;IMGUI_ENABLE_FREETYPE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;dwmapi.lib;dxgi.lib;freetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)thirdparty\freetype\win64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>LIBCMT;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <Optimization>MaxSpeed</Optimization>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)thirdparty;$(ProjectDir)thirdparty\imgui;$(ProjectDir)thirdparty\imgui\backends;$(ProjectDir)thirdparty\imgui\misc\freetype;$(ProjectDir)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>NOMINMAX;IMGUI_DEFINE_MATH_OPERATORS;IMGUI_DISABLE_OBSOLETE_FUNCTIONS;IMGUI_ENABLE_FREETYPE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/utf-8 /experimental:deterministic &quot;/pathmap:$(ProjectDir)=vexa_menu/&quot; %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <RandomizedBaseAddress>true</RandomizedBaseAddress>
+      <DataExecutionPrevention>true</DataExecutionPrevention>
+      <AdditionalDependencies>d3d11.lib;dwmapi.lib;dxgi.lib;freetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)thirdparty\freetype\win64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalOptions>/Brepro /PDBALTPATH:%_PDB% %(AdditionalOptions)</AdditionalOptions>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

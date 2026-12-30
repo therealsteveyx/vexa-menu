@@ -1,0 +1,9 @@
+#pragma once
+
+#include "imgui.h"
+#include "imgui_internal.h"
+
+namespace vexa::menu
+{
+void visuals_radar_page(const ImRect& area);
+}
